@@ -1,8 +1,28 @@
-# AssemblyAwareTiling
+<h1 align="center">Assembly-aware Tiling for Standing Polyominoes</h1>
 
-Implementation of the following paper:
+<p align="center">
+  <a href="https://haonanomo.github.io/AssemblyAwareTiling/"><img src="https://img.shields.io/badge/Project-Page-2878B5" alt="Project Page"></a>
+  <a href="https://haonanomo.github.io/AssemblyAwareTiling/assets/paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B54136" alt="Paper PDF"></a>
+  <a href="https://doi.org/10.1145/3829340.3842268"><img src="https://img.shields.io/badge/ACM-DOI-0085CA" alt="ACM DOI"></a>
+  <a href="#citation"><img src="https://img.shields.io/badge/Citation-BibTeX-5C6975" alt="Citation BibTeX"></a>
+</p>
 
-Assembly-aware Tiling for Standing Polyominoes (SIGGRAPH Asia 2026)
+<p align="center">
+  <a href="https://orcid.org/0009-0003-6086-3932">Haonan Zhang</a>,
+  <a href="https://orcid.org/0009-0002-3295-5795">Wenjun Liu</a>,
+  <a href="https://orcid.org/0009-0005-8630-5765">Xingxin He</a>,
+  <a href="https://stevenhan1991.github.io/">Jun Han</a>,
+  <a href="https://kiki007.github.io/">Ziqi Wang</a>
+</p>
+
+<p align="center">The Hong Kong University of Science and Technology</p>
+<p align="center"><strong>SIGGRAPH Asia 2026</strong></p>
+
+<p align="center">
+  <a href="https://haonanomo.github.io/AssemblyAwareTiling/"><img src="docs/assets/teaser.png" alt="Standing polyomino structures and dual-arm robotic assembly" width="100%"></a>
+</p>
+
+Official implementation of <em>Assembly-aware Tiling for Standing Polyominoes</em>.
 
 ## Installation
 
@@ -83,3 +103,22 @@ python train_stability.py --task seq --data_dir <data_dir>
 
 - **Input:** Tiled boards, a JAX stability checker, and optional hold masks.
 - **Output:** Stability predictions.
+
+## Citation
+
+If you use this work, please cite:
+
+```bibtex
+@inproceedings{zhang2026assembly,
+  title     = {Assembly-aware Tiling for Standing Polyominoes},
+  author    = {Zhang, Haonan and Liu, Wenjun and He, Xingxin and
+               Han, Jun and Wang, Ziqi},
+  booktitle = {Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  series    = {SA Conference Papers '26},
+  year      = {2026},
+  pages     = {1--11},
+  publisher = {ACM},
+  doi       = {10.1145/3829340.3842268},
+  url       = {https://doi.org/10.1145/3829340.3842268}
+}
+```
