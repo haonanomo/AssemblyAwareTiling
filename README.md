@@ -17,10 +17,6 @@
 
 <p align="center">The Hong Kong University of Science and Technology</p>
 
-<p align="center">
-  <img src="docs/assets/institutions.svg" alt="HKUST, ISD, Von Neumann Institute and Robotics Institute" width="720">
-</p>
-
 <p align="center"><strong>SIGGRAPH Asia 2026</strong></p>
 
 <p align="center">
