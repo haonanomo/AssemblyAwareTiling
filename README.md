@@ -1,8 +1,5 @@
 # Assembly-aware Tiling for Standing Polyominoes
 
-Academic project website. Published from `main` using GitHub Pages.
-Algorithm repository: https://github.com/haonanomo/AssemblyAwareTiling
+[Project page](https://haonanomo.github.io/AssemblyAwareTiling/) · [Code](https://github.com/haonanomo/AssemblyAwareTiling/tree/main) · [Paper](https://doi.org/10.1145/3829340.3842268)
 
-Edit HTML, CSS and JavaScript directly; no build step is required.
-Original institutional marks belong to their respective institutions.
-Three.js retains its MIT license header; Jost licenses are in assets/fonts/.
+Static website published from the `gh-pages` branch.
